@@ -1,1 +1,1 @@
-window.XAY_CONFIG = {"apiUrl":"https://script.google.com/macros/s/AKfycbx0mE5JTF3cBu4eH5BQfnGcJITfbydWQLWDpZ_6l1g3NDsIgvmsSxBXq543fOIyi6KnPw/exec","appUrl":"https://lcg13n-lcg.github.io/lcg-xay-survey-system/","version":"1.0.0","shell":"62bd377f"};
+window.XAY_CONFIG = {"apiUrl":"https://script.google.com/macros/s/AKfycbxWTUxExB-2i3TEbPVqhDokHCA3pMo7sLbPf4yEuNI54oXs2b3rxI6uaW7ucvsaGGLlJA/exec","appUrl":"https://lcg13n-lcg.github.io/lcg-xay-survey-system/","version":"1.0.0","shell":"d78df939"};
